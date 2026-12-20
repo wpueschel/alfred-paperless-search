@@ -1,5 +1,17 @@
 # <img src='Workflow/icon.png' width='45' align='center' alt='icon'> Paperless Search
 
+> [!NOTE]
+> Fork of [FireFingers21/alfred-paperless-search](https://github.com/FireFingers21/alfred-paperless-search) that keeps the API token in the macOS Keychain. It has its own bundle ID and gets no updates from the Alfred Gallery; the Gallery link below installs the original.
+>
+> To install or update, build the workflow from a clone and import it:
+>
+> ```sh
+> git clone -b keychain-token https://github.com/wpueschel/alfred-paperless-search.git
+> cd alfred-paperless-search
+> git archive --format=zip -o Paperless.Search.alfredworkflow HEAD:Workflow
+> open Paperless.Search.alfredworkflow
+> ```
+
 Search & view Paperless-ngx documents in Alfred
 
 [⤓ Install from the Alfred Gallery](https://alfred.app/workflows/firefingers21/paperless-search/)
